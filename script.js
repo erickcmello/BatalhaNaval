@@ -34,7 +34,7 @@ for (i = 1; i <= 10; i++) {
   selecaofila = parseInt(prompt("Digite o número para fileira : ")) - 1;
   selecaocolun = parseInt(prompt("Digite o número para coluna : ")) - 1;
   //sistema de validação da opção
-  if (selecaofila <= 5) {
+  if (selecaofila < 5) {
     if (selecaocolun < 5) {
       if (campo[selecaofila][selecaocolun] == false) {
         campoInterface[selecaofila + 1][selecaocolun + 1] = "x";
